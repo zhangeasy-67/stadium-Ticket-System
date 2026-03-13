@@ -1,0 +1,20 @@
+stadium-management/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── stadium/
+│   │   │           ├── controller/
+│   │   │           ├── dao/
+│   │   │           ├── model/
+│   │   │           ├── service/
+│   │   │           └── util/
+│   │   ├── resources/
+│   │   └── webapp/
+│   │       ├── WEB-INF/
+│   │       │   └── web.xml
+│   │       ├── css/
+│   │       ├── js/
+│   │       └── index.jsp
+│   └── test/
+└── pom.xml 
